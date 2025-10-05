@@ -1,0 +1,19 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-us'
+title = 'My New Hugo Site'
+theme = 'ananke'
+enableEmoji = true
+
+[security.exec]
+allow = ["^asciidoctor$"]
+
+
+[markup.asciidocExt]
+    extensions = ["asciidoctor-html5s", "asciidoctor-diagram"]
+#    backend = "html5s"
+    workingFolderCurrent = true
+    trace = true
+
+
+[os.environ]
+GEM_PATH = "/home/philipf/.local/share/gem/ruby:/usr/share/gems:/usr/local/share/gems"

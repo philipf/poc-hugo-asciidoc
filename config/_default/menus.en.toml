@@ -1,0 +1,17 @@
+[[main]]
+none = "none"
+
+[[main]]
+name = "Blog"
+pre = "blogger"
+pageRef = "posts"
+identifier = "88PDNZpk4Y"
+weight = 9_999
+
+[[footer]]
+none = "none"
+
+[[footer]]
+pageRef = "newSite"
+identifier = "F4olIvkAD0"
+weight = 9_999
